@@ -1,0 +1,315 @@
+
+#EXTINF:-1 group-title="Indian Bangla" tvg-logo="logo",Etv Bangla Cinema
+http://103.161.153.165:8000/play/a00l/index.m3u8
+
+#EXTINF:-1 group-title="Cricket" tvg-logo="logo",T Sports 
+http://103.175.242.10:8080/tsports1/index.m3u8
+
+
+#EXTINF:-1 group-title="Indian Bangla" tvg-logo="logo",Sananda Tv
+https://live.sanandatelevision.in/sananda/index.m3u8
+
+#EXTINF:-1 group-title="Indian Bangla" tvg-logo="logo",Sananda Cinema
+http://103.161.153.165:8000/play/a03a/index.m3u8
+
+
+#EXTINF:-1 group-title="Indian Bangla" tvg-logo="logo",Sun Bangla HD
+http://starshare.online:80/live/Jen12345/Jen54321/3753.ts
+
+#EXTINF:-1 group-title="Indian Bangla" tvg-logo="logo",Sun Bangla HD
+http://103.161.153.165:8000/play/a03k/index.m3u8
+
+
+#EXTINF:-1 group-title="Indian Bangla" tvg-logo="logo",Star Jalsha HD
+http://starshare.online:80/live/Jen12345/Jen54321/98883.ts
+
+#EXTINF:-1 group-title="Indian Bangla" tvg-logo="logo",Star Jalsha HD
+http://103.161.153.165:8000/play/starjal/index.m3u8
+
+
+#EXTINF:-1 group-title="Indian Bangla" tvg-logo="logo",Zee Bangla HD
+http://starshare.online:80/live/Jen12345/Jen54321/98881.ts
+
+#EXTINF:-1 group-title="Indian Bangla" tvg-logo="logo",Zee Bangla HD
+http://103.161.153.165:8000/play/zeebnhd/index.m3u8
+
+#EXTINF:-1 group-title="Indian Bangla" tvg-logo="logo",Akash Aath
+http://starshare.online:80/live/Jen12345/Jen54321/396.ts
+
+#EXTINF:-1 group-title="Indian Bangla" tvg-logo="logo",Colors Bangla HD
+http://starshare.online:80/live/Jen12345/Jen54321/98882.ts
+
+#EXTINF:-1 group-title="Kolkata bangla" tvg-logo="logo",Colors Bangla Cinema
+http://starshare.online:80/live/Jen12345/Jen54321/271038.ts
+
+#EXTINF:-1 group-title="Indian Bangla" tvg-logo="logo",Jalsha Movies HD
+http://starshare.online:80/live/Jen12345/Jen54321/23304.ts
+
+#EXTINF:-1 group-title="Indian Bangla" tvg-logo="logo",Jalsha Movies HD
+http://103.161.153.165:8000/play/a01e/index.m3u8
+
+#EXTINF:-1 group-title="Kolkata bangla" tvg-logo="logo",Sony Aath
+http://starshare.online:80/live/Jen12345/Jen54321/4083.ts
+
+#EXTINF:-1 group-title="Kolkata bangla" tvg-logo="logo",Sony Aath
+http://103.161.153.165:8000/play/sonyatth/index.m3u8
+
+#EXTINF:-1 group-title="Indian Bangla" tvg-logo="logo",Zee Bangla Cinema
+http://starshare.online:80/live/Jen12345/Jen54321/49615.ts
+
+#EXTINF:-1 group-title="Indian Bangla" tvg-logo="logo",Zee Bangla Cinema
+http://103.161.153.165:8000/play/zeebncn/index.m3u8
+
+#EXTINF:-1 group-title="Kolkata bangla" tvg-logo="logo",Bangla Plus
+https://live-stream.utkalbongo.com/hls/livebanglatvstream.m3u8
+
+#EXTINF:-1 group-title="Kolkata bangla" tvg-logo="logo",Enter 10 Bangla
+https://live-bangla.akamaized.net/liveabr/pub-iobanglakp3sff/live_720p/chunks.m3u8
+
+#EXTINF:-1 group-title="Kolkata bangla" tvg-logo="logo",Enter 10 Bangla
+http://103.161.153.165:8000/play/a01c/index.m3u8
+
+#EXTINF:-1 group-title="Kolkata bangla" tvg-logo="logo",ZB Cartoon 
+https://server.zillarbarta.com/zbcatun/video.m3u8
+
+#EXTINF:-1 group-title="Kolkata bangla" tvg-logo="logo",DD Bangla
+http://starshare.online:80/live/Jen12345/Jen54321/4049.ts
+
+#EXTINF:-1 group-title="Kolkata bangla" tvg-logo="logo",ZB Cinema
+https://server.zillarbarta.com/ZBCINEMA/index.m3u8
+
+#EXTINF:-1 group-title="Kolkata bangla" tvg-logo="logo",Dhoom Music
+http://103.175.73.12:8080/live/378/378_0.m3u8
+
+#EXTINF:-1 group-title="Kolkata bangla" tvg-logo="logo",Amar Bangla
+https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/amarbanglatv.stream/playlist.m3u8
+
+#EXTINF:-1 group-title="Kolkata bangla" tvg-logo="logo",Rangeen Tv
+http://103.175.73.12:8080/live/202/202_0.m3u8
+
+#EXTINF:-1 group-title="Kolkata bangla" tvg-logo="logo",Amar Bangla
+http://115.187.41.216:8080/hls/amarbangla/index.m3u8
+
+#EXTINF:-1 group-title="Kolkata bangla" tvg-logo="logo",Amar Digital
+http://115.187.41.216:8080/hls/amardigital/index.m3u8
+
+#EXTINF:-1 group-title="Kolkata bangla" tvg-logo="logo",Mon Tv
+http://115.187.41.216:8080/hls/montvbangla/index.m3u8
+
+#EXTINF:-1 group-title="Indian Bangla" tvg-logo="logo",Bangla Cinema
+https://cloudfrontnet.vercel.app/tplay/playout/209627/master.m3u8
+
+
+#EXTINF:-1 group-title="Indian Bangla" tvg-logo="logo",DD Bangla 
+https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/7ff57cc9046b4c188b51a0d506f36e7f/index_3.m3u8
+
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="logo",P Tv Bangla
+http://103.121.61.218/tmp_hls/1ecfb463472ec9115b10c292ef8bc986/index.m3u8
+
+#EXTINF:-1 group-title="Indian Bangla" tvg-logo="logo",Channel 16
+http://103.121.61.218/tmp_hls/f64eac11f2cd8f0efa196f8ad173178e/index.m3u8
+
+#EXTINF:-1 group-title="Indian Bangla" tvg-logo="logo",Ja Tv
+http://103.121.61.218/tmp_hls/86b122d4358357d834a87ce618a55de0/index.m3u8
+
+#EXTINF:-1 group-title="Indian Bangla" tvg-logo="logo",VIP Tv
+http://59.152.99.22:9999/live/channel1/index.m3u8
+
+#EXTINF:-1 group-title="Indian Bangla" tvg-logo="logo",Tv Nine Bangla
+http://starshare.online:80/live/Jen12345/Jen54321/3804.ts
+
+
+#EXTINF:-1 group-title="Kolkata bangla" tvg-logo="logo",BHI Channel 
+http://15.235.185.236/hls/bhi.m3u8
+
+#EXTINF:-1 group-title="Kolkata bangla" tvg-logo="logo",Movies
+https://cloudfrontnet.vercel.app/tplay/playout/209627/master.m3u8
+
+#EXTINF:-1 group-title="Kolkata bangla" tvg-logo="logo",Bengali Beats
+https://tplay.live/originals/bengali-beats/index.m3u8
+
+
+
+#EXTINF:-1 group-title="Kolkata bangla" tvg-logo="logo",Zee 24 Ghonta
+https://d2dsoyvkr33m05.cloudfront.net/index_1.m3u8
+
+#EXTINF:-1 group-title="Kolkata bangla" tvg-logo="logo",ABP Ananda
+https://amg01448-samsungin-abpananda-samsungin-ad-pw.amagi.tv/playlist/amg01448-samsungin-abpananda-samsungin/playlist.m3u8
+
+#EXTINF:-1 group-title="Kolkata bangla" tvg-logo="logo",News 18 Bangla
+https://amg01448-samsungin-news18bangla-samsungin-ad-qy.amagi.tv/playlist/amg01448-samsungin-news18bangla-samsungin/playlist.m3u8
+
+#EXTINF:-1 group-title="Kolkata bangla" tvg-logo="logo",R Plus News
+https://thelegitpro.in/pntv/rplusnews24x7/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 group-title="Kolkata bangla" tvg-logo="logo",Calcutta News
+https://akdnetwork.co.in/live/cnnew/index.m3u8
+
+#EXTINF:-1 group-title="Kolkata bangla" tvg-logo="logo",Kolkata Tv
+https://cdn.ottlive.co.in/kolkatatv/index.m3u8
+
+#EXTINF:-1 group-title="Kolkata bangla" tvg-logo="logo",Republic Bangla
+https://amg01218-republictvfast-amg01218c1-samsung-in-1918.playouts.now.amagi.tv/playlist/amg01218-republictvfast-rbangla-samsungin/playlist.m3u8
+
+
+#EXTINF:-1 group-title="Kolkata bangla" tvg-logo="logo",R Plus Gold
+http://103.175.73.12:8080/live/198/198_0.m3u8
+
+#EXTINF:-1 group-title="Kolkata bangla" tvg-logo="logo",Khusboo Bangla
+http://103.175.73.12:8080/live/375/375_0.m3u8
+
+
+#EXTINF:-1 group-title="Kolkata bangla" tvg-logo="logo",Bhakti Bangla
+http://115.187.41.216:8080/hls/bhaktibangla/index.m3u8
+
+#EXTINF:-1 group-title="Kolkata bangla" tvg-logo="logo",Zee 24 Ghonta
+https://d2dsoyvkr33m05.cloudfront.net/index_1.m3u8
+
+
+
+
+#EXTINF:-1 group-title="Indian Bangla" tvg-logo="logo",Tv Nine
+https://amg01448-samsungin-tv9bangla-samsungin-9lgnh.amagi.tv/playlist/amg01448-samsungin-tv9bangla-samsungin/playlist.m3u8
+
+
+
+#EXTINF:-1 group-title="Indian Bangla" tvg-logo="logo",Orange  Bangla 
+https://cdn-4.pishow.tv/live/1499/1499_2.m3u8
+
+
+#EXTINF:-1 group-title="Indian Bangla" tvg-logo="logo",R Plus
+https://thelegitpro.in/pntv/rplusnews24x7/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 group-title="Indian Bangla" tvg-logo="logo",T Play Movies 
+https://tplay.live/playlist/movies/bangla-movies/index.m3u8
+
+
+#EXTINF:-1 group-title="Indian Bangla" tvg-logo="logo",K Tv Bangla
+https://server.livelegitpro.in:9899/tribetv/tribetv/index.m3u8
+
+
+#EXTINF:-1 group-title="Indian Bangla" tvg-logo="logo",High News
+http://highmedia.livebox.co.in:80/HIGHNEWShls/LIVE.m3u8
+
+
+#EXTINF:-1 group-title="Indian Bangla" tvg-logo="logo",Movies 1
+http://starshare.online:80/live/Jen12345/Jen54321/136496.ts
+
+#EXTINF:-1 group-title="Indian Bangla" tvg-logo="logo",Movies 2
+http://starshare.online:80/live/Jen12345/Jen54321/136497.ts
+
+
+#EXTINF:-1 group-title="Indian Bangla" tvg-logo="logo",Movies 3 
+http://starshare.online:80/live/Jen12345/Jen54321/136498.ts
+
+
+#EXTINF:-1 group-title="Indian Bangla" tvg-logo="logo",Movies 4
+http://starshare.online:80/live/Jen12345/Jen54321/136500.ts
+
+
+#EXTINF:-1 group-title="Indian Bangla" tvg-logo="logo",Movies 5
+http://starshare.online:80/live/Jen12345/Jen54321/136501.ts
+
+
+
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=de8045e9f0fb4d03845dcc4a8bd7712a:6807bd09bda34ada83152908192af6d6
+#EXTINF:-1 tvg-id="&Pictures HD" tvg-logo="https://akamaividz2.zee5.com/image/upload/resources/0-9-tvpictureshd/channel_web/1170x658withlog1476130363.png" group-title="ZEE5", &pictures HD
+https://d1g8wgjurz8via.cloudfront.net/bpk-tv/Andpictureshd/default/index.mpd
+
+
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=65c3633157574361b191059e46e72968:78450b11381340c297d96c13183d3744
+#EXTINF:-1 tvg-id="Zee TV HD" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Zee TV HD.png" group-title="ZEE5",Zee TV HD
+https://d1g8wgjurz8via.cloudfront.net/bpk-tv/Zeetvhd/default/index.mpd
+
+
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","k":"XUCpAyOPStmKu-0Yd9Tj0Q","kid":"9WvqrJ8SRhaHLHQcnOT6Tg"}],"type":"temporary"}
+#EXTINF:-1 tvg-id="Zee Cinema HD" tvg-logo="https://akamaividz2.zee5.com/image/upload/resources/0-9-zeecinemahd/channel_web/1170x658withlogo167952257.png" tvg-chno="165" group-title="Watcho Dishtv",Zee Cinema HD
+#EXTVLCOPT:http-user-agent=Safari/537.36
+https://d1g8wgjurz8via.cloudfront.net/bpk-tv/Zeecinemahd/default/manifest.mpd
+
+
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=8dea532cabfe4f71ba20f62310e7949f:7a214a974e4f4d1d9bb66364d5f0cb92
+#EXTINF:-1 tvg-id="& Pictures SD" tvg-logo="https://akamaividz2.zee5.com/image/upload/resources/0-9-pictures/channel_web/1170x658withlog_1269578414.png" group-title="Watcho Dishtv",&Pictures SD
+https://d1g8wgjurz8via.cloudfront.net/bpk-tv/Andpictures/default/manifest.mpd
+
+
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=ed068cf84f0640ccbc7c0e395c0a272e:bb722190f2bb446391020411a7d0828b
+#EXTINF:-1 tvg-id="Zee TV SD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Zee_TV.png" tvg-chno="1351" group-title="Watcho Dishtv",Zee TV SD
+https://d1g8wgjurz8via.cloudfront.net/bpk-tv/Zeetv/default/manifest.mpd
+
+
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=43513b13f4b542e39c9265921dfc1726:b0b2678bcd274c37b888a6c987d502ed
+#EXTINF:-1 tvg-id="Zee Cinema SD" tvg-logo="https://akamaividz2.zee5.com/image/upload/resources/0-9-zeecinema/channel_web/1170x658withlogo_807278654.png" group-title="Watcho Dishtv",Zee Cinema SD
+https://d1g8wgjurz8via.cloudfront.net/bpk-tv/Zeecinema/default/manifest.mpd
+
+
+#EXTINF:-1 tvg-id="Big Magic" tvg-logo="https://akamaividz2.zee5.com/image/upload/resources/0-9-bigmagic_1786965389/channel_list/1170x658withlog2022520414.png",Big Magic
+https://mumt05.tangotv.in/BIGMAGIC/index.mpd
+
+
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","k":"HD6fzl8BRUK-nNH3SRgSBA","kid":"QCNhNFd3TL63GmLDOZcOYw"}],"type":"temporary"}
+#EXTINF:1 tvg-id="Zee Anmol" tvg-logo="https://akamaividz2.zee5.com/image/upload/resources/0-9-zeeanmol/channel_web/1170x658withlog_1844143347.png" group-title="Watcho Dishtv",Zee Anmol
+https://d1g8wgjurz8via.cloudfront.net/bpk-tv/Zeeanmol/default/manifest.mpd
+
+
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","k":"RooLjT1dQtilxBu4dTkKdA","kid":"gSQRy6i8QseesrGc14rT8w"}],"type":"temporary"}
+#EXTINF:1 tvg-id="Zee Anmol Cinema" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Zee_Anmol_Cinema.png" group-title="Watcho Dishtv",Zee Anmol Cinema
+https://d1g8wgjurz8via.cloudfront.net/bpk-tv/Zeeanmolcinema/default/manifest.mpd
+
+
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=e61523260c614746b25b9a5523fe9a39:72ddbf37f76f49acbb8e140e7279e7a1
+#EXTINF:1 tvg-id="Zee Bollywood" tvg-logo="https://akamaividz2.zee5.com/image/upload/resources/0-9-zeeclassic/channel_web/1170x658e6b59efbc9c5471f9392f477f91f0c11.png" group-title="Watcho Dishtv",Zee Bollywood
+https://d1g8wgjurz8via.cloudfront.net/bpk-tv/Zeebollywood/default/manifest.mpd
+
+
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=67d18634ccb04875875c60fb8d9caaba:99a66471c09e4b8a8dc39a0de6803f75
+#EXTINF:-1 tvg-id="&TV HD" tvg-logo="https://akamaividz2.zee5.com/image/upload/resources/0-9-tvhd_0/channel_web/1170x658withlogo378606665.png" group-title="ZEE5",&TV HD
+https://d1g8wgjurz8via.cloudfront.net/bpk-tv/Andtvhd/default/index.mpd
+
+
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","k":"Xzoj8ac8TJarq85f_-ewaw","kid":"Jt-G7uuwTX-8RclI926B_Q"}],"type":"temporary"}
+#EXTINF:1 tvg-id="&TV SD" group-title="ZEE5" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/And_TV.png" group-title="Watcho Dishtv",&TV SD
+https://d1g8wgjurz8via.cloudfront.net/bpk-tv/Andtv/default/manifest.mpd
+
+
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","k":"-fiy4wcERYuNuESihc4yvg","kid":"8PsU7r5HSmq3TIMB1VpyJA"}],"type":"temporary"}
+#EXTINF:-1 tvg-id="Zing" tvg-language="Hindi" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Zing.png" group-title="Watcho Dishtv",Zing
+https://d1g8wgjurz8via.cloudfront.net/bpk-tv/Zing/default/manifest.mpd
+
+
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","k":"PD6NAln3SPGDD3E6dpdg5w","kid":"nXoZF+4yRNGYGTzdH/H+rg"}],"type":"temporary"}
+#EXTINF:-1 tvg-id="Zee Action" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Zee_Action.png" group-title="Watcho Dishtv",Zee Action
+https://d1g8wgjurz8via.cloudfront.net/bpk-tv/Zeeaction/default/main.mpd
+
+
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","k":"ne9DFfAAQBmjcFvLPPMMow","kid":"hu3snjt9QEKk1KHKFPhH7g"}],"type":"temporary"}
+#EXTINF:-1 tvg-id="Zoom" tvg-name="ZOOM" tvg-type="Music" group-title="ZEE5" tvg-language="Hindi" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Zoom.png" group-title="Watcho Dishtv",ZOOM
+https://d1g8wgjurz8via.cloudfront.net/bpk-tv/Zoom2/default/manifest.mpd
+
+
+
+
+
+
+
+
+
+
+
+
+
+
